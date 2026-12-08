@@ -5,7 +5,8 @@ import {
   FaYoutube,
   FaTwitter,
   FaLinkedin,
-  FaEnvelope
+  FaEnvelope, 
+  FaGithub
 } from "react-icons/fa";
 export default function Links(){
     return(
@@ -28,6 +29,12 @@ export default function Links(){
                   >
                   <Star />
                   Client Reviews
+                 </Link>
+                 <Link href="/https://github.com/darius0x01"
+                  className="flex gap-2 text-blue-500 underline"
+                 >
+                  <FaGithub />
+                  Github
                  </Link>
                  <Link href="/skills"
                   className="flex gap-2 text-blue-500 underline"
