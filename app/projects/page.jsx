@@ -49,7 +49,7 @@ export default function Projects(){
             "Tailwind CSS",
             
             ],
-            liveDemo: "https://",
+            liveDemo: "https://kampalamodelschool.vercel.app",
             github: "https://github.com/dariusjackony",
         },
         {
