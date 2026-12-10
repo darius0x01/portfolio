@@ -30,7 +30,7 @@ export default function Links(){
                   <Star />
                   Client Reviews
                  </Link>
-                 <Link href="/https://github.com/darius0x01"
+                 <Link href="https://github.com/darius0x01"
                   className="flex gap-2 text-blue-500 underline"
                  >
                   <FaGithub />
