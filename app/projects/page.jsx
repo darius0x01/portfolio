@@ -3,7 +3,8 @@ import ecommerce from "../assets/luxury.png";
 import Trial from "../assets/trial.png";
 import School from "../assets/school.png";
 import vibes from "../assets/Screenshot from 2026-08-19 21-57-36.png";
-import Agriculture from "../assets/coffee-plant-1.webp"
+import Agriculture from "../assets/coffee-plant-1.webp";
+import FightBase from "../assets/Screenshot from 2026-12-12 12-30-59.png";
 import Image from "next/image";
 import { FaGithub } from "react-icons/fa";
 import { Monitor } from "lucide-react";
@@ -25,10 +26,10 @@ export default function Projects(){
         },
         {
             id: 2,
-            name: "AI-Powered Agriculture Platform",
+            name: "FightBase Platform",
             image: Agriculture,
             description:
-                "An AI-powered agriculture platform designed to help farmers make smarter decisions through intelligent insights, crop guidance, and data-driven farming solutions.",
+                "A boxing mangement platform designed to connect fighter, coaches, and boxing clubs. . .  Currently under development.",
             technologies: [
                 "Next.js",
                 "Tailwind CSS",
@@ -40,6 +41,21 @@ export default function Projects(){
             },
         {
             id: 3,
+            name: "AI-Powered Agriculture Platform",
+            image: Agriculture,
+            description:
+                "An AI-powered agriculture platform designed to help farmers make smarter decisions through intelligent insights, crop guidance, and data-driven farming solutions.",
+            technologies: [
+                "Next.js",
+                "Tailwind CSS",
+                "Python",
+                
+            ],
+            liveDemo: "https://",
+            github: "https://github.com/dariusjackony",
+            },
+        {
+            id: 4,
             name: "School website",
             image: School,
             description:
@@ -53,7 +69,7 @@ export default function Projects(){
             github: "https://github.com/dariusjackony",
         },
         {
-            id: 4,
+            id: 5,
             name: "Event Experience Website",
             image: vibes,
             description:
