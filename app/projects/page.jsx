@@ -27,7 +27,7 @@ export default function Projects(){
         {
             id: 2,
             name: "FightBase Platform",
-            image: Agriculture,
+            image: FightBase,
             description:
                 "A boxing mangement platform designed to connect fighter, coaches, and boxing clubs. . .  Currently under development.",
             technologies: [
