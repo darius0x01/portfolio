@@ -6,7 +6,7 @@ export default function Hero(){
     return(
         <div className="px-4 mt-2 flex flex-col gap-5 md:flex-row max-w-4xl mx-auto ">
             <div>
-                <h2 className="text-3xl font-medium tracking-wide">System Designer. Problem Solver.</h2>
+                <h2 className="text-2xl font-medium tracking-wide">System Designer. Problem Solver.</h2>
                 <div className="mt-3">
                     <p className="mt-1 text-gray-700 dark:text-white leading-relaxed">
                      I'm <span className="font-semibold">Darius Jackony</span>.

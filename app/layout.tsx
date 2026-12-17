@@ -37,13 +37,13 @@ export default function RootLayout({
       className={inter.variable}
       suppressHydrationWarning
     >
-      <head>
+      {/* <head>
         <script
           defer
           src="https://app.fastbots.ai/embed.js"
           data-bot-id="cmt92yuzm038ro11pqj5cesz4"
         />
-      </head>
+      </head> */}
 
       <body>
         <Providers>
